@@ -1,1 +1,1 @@
-# [How to Register My Mod's Skills]
+# [[How to Register My Mod's Skills]]
